@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="background-circle circle-one"></div>
+    <div class="background-circle circle-two"></div>
+
+    <main class="container">
+        <div class="header">
+            <div class="logo">₿</div>
+            <h1>Currency<span>Flow</span></h1>
+            <p>Smart and simple currency conversion</p>
+        </div>
+
+        <section class="converter-card">
+
+            <div class="card-heading">
+                <h2>Currency Converter</h2>
+                <span class="live-status">
+                    <span class="dot"></span> LIVE RATES
+                </span>
+            </div>
+
+            <div class="input-group">
+                <label>Amount</label>
+                <input type="number" id="amount" value="100" min="0" placeholder="Enter amount">
+            </div>
+
+            <div class="currency-section">
+
+                <div class="currency-box">
+                    <label>From</label>
+                    <div class="select-wrapper">
+                        <span id="fromFlag">🇮🇳</span>
+                        <select id="fromCurrency"></select>
+                    </div>
+                </div>
+
+                <button class="swap-btn" id="swapBtn" title="Swap currencies">
+                    ⇄
+                </button>
+
+                <div class="currency-box">
+                    <label>To</label>
+                    <div class="select-wrapper">
+                        <span id="toFlag">🇺🇸</span>
+                        <select id="toCurrency"></select>
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="convert-btn" id="convertBtn">
+                Convert Currency <span>→</span>
+            </button>
+
+            <div class="result-box">
+                <p>Converted Amount</p>
+                <h2 id="result">0.00 USD</h2>
+                <div class="rate-info" id="rateInfo">
+                    Enter amount to convert
+                </div>
+            </div>
+
+            <p class="error-message" id="errorMessage"></p>
+
+            <div class="footer">
+                <span>⚡ Powered by ExchangeRate API</span>
+                <span id="updateTime">Ready to convert</span>
+            </div>
+
+        </section>
+
+        <p class="copyright">© 2026 CurrencyFlow. All rights reserved.</p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
